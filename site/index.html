@@ -205,14 +205,6 @@ squeue -u $USER</pre>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="limits"><strong>What this does not do</strong><ul>
-    <li>The training job is a small demo model on random data. It exists to exercise the deployment, not to train anything useful.</li>
-    <li>This page has no GPU and runs no PyTorch. The planner and the Slurm check are page-side arithmetic.</li>
-    <li>The image and registry names in the manifests and Jenkinsfile are placeholders for your own.</li>
-    <li>On failure the Jenkinsfile calls an OpenAI-based triage step from the shared library.</li>
-  </ul></div>
-</div></section>
 
 
 <footer><div class="wrap">
