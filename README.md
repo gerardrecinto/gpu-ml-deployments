@@ -1,5 +1,7 @@
 # GPU App Deployments
 
+**Live site:** [https://gerardrecinto.github.io/gpu-ml-deployments/](https://gerardrecinto.github.io/gpu-ml-deployments/)
+
 ![CI](https://github.com/gerardrecinto/gpu-ml-deployments/actions/workflows/ci.yml/badge.svg)
 ![Release](https://github.com/gerardrecinto/gpu-ml-deployments/actions/workflows/release.yml/badge.svg)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
